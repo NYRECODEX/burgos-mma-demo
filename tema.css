@@ -1,0 +1,13 @@
+:root{
+--bg:#120d0c;--bgr:18 13 12;--bg2:#231a18;--ink:#fbf6ea;--mute:#c4b8ab;--line:#43342f;
+--p:#e5383b;--onp:#120d0c;--a:#f4e9d0;--ona:#120d0c;--r:6px;
+--disp:'Big Shoulders Display',Impact,sans-serif;--body:Figtree,Arial,sans-serif;--dw:900;--ds:normal;--dc:uppercase;--dt:0;
+--h1:clamp(4.8rem,27.5vw,17rem);--h1b:clamp(1.8rem,9vw,5.4rem);--h1l:.8;--h2:clamp(2.8rem,7vw,5rem);--h1d:min(20vw,33vh,17rem);--h1bd:clamp(1.8rem,9vw,5.4rem);
+--pos:50% 52%;--posm:50% 45%;--foto:contrast(1.05);
+}
+.week,.day-tabs{--days:6}
+.levels i:nth-child(1){--c:#f5f5f0}
+.levels i:nth-child(2){--c:#2f6fe0}
+.levels i:nth-child(3){--c:#8a4fd0}
+.levels i:nth-child(4){--c:#8b5a34}
+.levels i:nth-child(5){--c:#e5383b}
